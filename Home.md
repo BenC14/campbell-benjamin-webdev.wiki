@@ -8,3 +8,9 @@ Relevant links
 * [Heroku App](https://campbell-benjamin-webdev.herokuapp.com)
 * [Project]
 * [Assignments]
+
+    * [Assignment 1](https://github.com/BenC14/campbell-benjamin-webdev/releases/tag/1.0)
+    * [Assignment 2](https://github.com/BenC14/campbell-benjamin-webdev/releases/tag/assignment2)
+    * [Assignment 3](https://github.com/BenC14/campbell-benjamin-webdev/releases/tag/assignment3)
+    * [Assignment 4](https://github.com/BenC14/campbell-benjamin-webdev/releases/tag/assignment4.2)
+
